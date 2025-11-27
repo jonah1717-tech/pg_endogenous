@@ -1,0 +1,20 @@
+{% extends "global/Page.html" %}
+
+{% block title %}Effort Decision{% endblock %}
+
+{% block content %}
+<h2>Effort Decision — Round {{ player.round_number }}</h2>
+<p>You have an endowment of {{ endowment }} effort units.</p>
+
+<form method="post">
+    {% csrf_token %}
+    <div>
+        {{ form.effort_to_firm.label_tag }}
+        {{ form.effort_to_firm }}
+    </div>
+    <div style="margin-top:1em">
+        <input type="submit" value="Submit" class="otree-btn">
+    </div>
+</form>
+
+{% endblock %}

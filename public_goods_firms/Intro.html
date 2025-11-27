@@ -1,0 +1,14 @@
+{% extends "global/Page.html" %}
+{% load otree %}
+
+{% block title %}Introduction{% endblock %}
+
+{% block content %}
+<h1>Welcome to the Public Goods Firms experiment</h1>
+
+<p>This experiment has {{ num_rounds }} rounds. You are in round {{ player.round_number }}.</p>
+
+<p>Click Next to continue.</p>
+
+{% next_button %}
+{% endblock %}

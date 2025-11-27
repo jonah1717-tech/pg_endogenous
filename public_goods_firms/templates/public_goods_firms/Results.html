@@ -1,0 +1,16 @@
+{% extends "global/Page.html" %}
+
+{% block title %}Results{% endblock %}
+
+{% block content %}
+<h2>Results — Round {{ player.round_number }}</h2>
+<ul>
+    <li><strong>Your effort to firm:</strong> {{ effort_to_firm }}</li>
+    <li><strong>Your effort kept:</strong> {{ effort_self }}</li>
+    <li><strong>Firm size:</strong> {{ firm_size }}</li>
+    <li><strong>Total effort in firm:</strong> {{ total_effort }}</li>
+    <li><strong>Per-capita points from firm:</strong> {{ per_capita_points }}</li>
+    <li><strong>Your payoff points:</strong> {{ payoff_points }}</li>
+</ul>
+
+{% endblock %}

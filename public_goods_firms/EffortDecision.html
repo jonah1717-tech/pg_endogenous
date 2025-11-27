@@ -1,0 +1,21 @@
+{% extends "global/Page.html" %}
+{% load otree %}
+
+{% block title %}Effort decision - Round {{ player.round_number }}{% endblock %}
+
+{% block content %}
+<h2>Round {{ player.round_number }} of {{ num_rounds }}</h2>
+
+<p>You have {{ endowment }} units of effort to allocate.</p>
+
+{% form %}
+<div>
+    <label for="id_effort_to_firm">How many units of effort do you want to allocate to your firm?</label><br>
+    {% formfield player.effort_to_firm %}
+</div>
+
+<div>
+    {% submit_button "Submit" %}
+</div>
+{% endform %}
+{% endblock %}

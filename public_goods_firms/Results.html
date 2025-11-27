@@ -1,0 +1,41 @@
+{% extends "global/Page.html" %}
+{% load otree %}
+
+{% block title %}Results - Round {{ player.round_number }}{% endblock %}
+
+{% block content %}
+<h2>Round {{ player.round_number }} Results</h2>
+
+<table>
+    <tr>
+        <td>Firm size:</td>
+        <td>{{ firm_size }}</td>
+    </tr>
+    <tr>
+        <td>Your effort to firm:</td>
+        <td>{{ effort_to_firm }}</td>
+    </tr>
+    <tr>
+        <td>Your effort to yourself:</td>
+        <td>{{ effort_self }}</td>
+    </tr>
+    <tr>
+        <td>Total firm effort:</td>
+        <td>{{ total_effort }}</td>
+    </tr>
+    <tr>
+        <td>Your share from firm:</td>
+        <td>{{ per_capita_points|floatformat:2 }}</td>
+    </tr>
+    <tr>
+        <td>Points from yourself:</td>
+        <td>{{ effort_self }}</td>
+    </tr>
+    <tr>
+        <td><strong>Total payoff this round:</strong></td>
+        <td><strong>{{ payoff_points|floatformat:2 }}</strong></td>
+    </tr>
+</table>
+
+{% next_button %}
+{% endblock %}
